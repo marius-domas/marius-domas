@@ -11,4 +11,4 @@ I am learning Python step by step through finance projects.
 - Python for finance: numpy, pandas, matplotlib
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/marius-domas-271317346)
+[LinkedIn](https://www.linkedin.com/in/marius-domas)
