@@ -1,16 +1,14 @@
-## Hi there 👋
+# Marius Domas
 
-<!--
-**marius-domas/marius-domas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+EDHEC Business School student (pre-master, Lille), interested in market finance.
+I am learning Python step by step through finance projects.
 
-Here are some ideas to get you started:
+## Projects
+- [finance-python](https://github.com/marius-domas/finance-python): options payoffs, profits and strategies (bull and bear spreads, straddle, strangle, butterfly) plotted with matplotlib. Next: returns and volatility with pandas, beta, Black-Scholes and Monte Carlo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- Options and the Greeks (Hull)
+- Python for finance: numpy, pandas, matplotlib
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/marius-domas-271317346)
